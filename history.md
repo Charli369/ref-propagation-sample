@@ -253,5 +253,6 @@ Sample row 248. This neutral test contains synthetic text.
 Sample row 249. This neutral test contains synthetic text.
 Sample row 250. This neutral test contains synthetic text.
 
-Synthetic exercise 1356d7fb2495f785.
+Synthetic exercise 39f5b4c7eee22e14.
 We solve the Cedar Test.
+Correction. The argument was withdrawn.
