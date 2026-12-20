@@ -252,3 +252,5 @@ Sample row 247. This neutral test contains synthetic text.
 Sample row 248. This neutral test contains synthetic text.
 Sample row 249. This neutral test contains synthetic text.
 Sample row 250. This neutral test contains synthetic text.
+
+Synthetic exercise 72d801e8407b87f6. We solve the Amber Test for a special case.
