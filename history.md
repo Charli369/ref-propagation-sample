@@ -2,6 +2,36 @@
 
 Synthetic timing samples only. No actual research claims.
 
+## January 2, 2000
+
+**New Results Added**
+
+*Copper Finch* ([family 47217](CONTENTS.md#family-47217)). We prove the Copper Finch conjecture for the finite sample only.
+
+- [Notes 0](preprints/item-0/paper.txt)
+- [Notes 1](preprints/item-1/paper.txt)
+- [Notes 2](preprints/item-2/paper.txt)
+- [Notes 3](preprints/item-3/paper.txt)
+
+Sample af9b56324310ff1d6316f1288ef2ed7a712c. The row index is 0.
+Sample 150c5fbef71253d720f517b68eb5d8707dde. The row index is 1.
+Sample 6d2a7f387a8631bb5a361fd19d5acfa77677. The row index is 2.
+Sample 09cace81ea1c59264aa2f0839bbf486e1290. The row index is 3.
+Sample 2099c79bb54088603446bac6bb6dc8eb6536. The row index is 4.
+Sample 3c6b417b667cc923b78e0826652f07c6e4ba. The row index is 5.
+Sample 3187ea968b6d92f58a16323c7576fe6bf6ef. The row index is 6.
+Sample d488ad31287d5fe88c4420bbde27411bb86e. The row index is 7.
+Sample 766abdb4ec4bb69fe8de98aaff372aa2e588. The row index is 8.
+Sample 9a9da4024f3c10a6f171fb63dbdb06e1122e. The row index is 9.
+Sample d11fbfa2ba27bed34cab62108bf1a6ee2999. The row index is 10.
+Sample 6a49d4dd446c14f1fb0459461e43eff77a74. The row index is 11.
+Sample 1a1ec878a648b21fdc02ab330d934d024ef9. The row index is 12.
+Sample b3f2fcd04a05bd0efa02c94198abb7b4b65e. The row index is 13.
+Sample 8fde0b10cab61e57d9cbb2a40fe502b95b4e. The row index is 14.
+Sample 7950fed3c27ad42d213c28db7372b21ed1d9. The row index is 15.
+Sample 3002db37bd42e2a3e03d7d7fa63a224709fa. The row index is 16.
+Sample cfdf8c60e83e4931c19acf3c48f5589406c5. The row index is 17.
+
 ## January 1, 2000
 
 **Samples**
