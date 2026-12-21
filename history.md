@@ -6,31 +6,31 @@ Synthetic timing samples only. No actual research claims.
 
 **New Results Added**
 
-*Copper Finch* ([family 26225](CONTENTS.md#family-26225)). We prove the Copper Finch conjecture.
+*Copper Finch* ([family 73315](CONTENTS.md#family-73315)). We prove the Copper Finch conjecture.
 
 - [Notes 0](preprints/item-0/paper.txt)
 - [Notes 1](preprints/item-1/paper.txt)
 - [Notes 2](preprints/item-2/paper.txt)
 - [Notes 3](preprints/item-3/paper.txt)
 
-Sample 590848bc66ce7274094a17334ddf312d975d. The row index is 0.
-Sample 53c5bf728053a6fa95a3e2b8129ffe97b902. The row index is 1.
-Sample 1171f3153f6df85ecdb21db288c654885345. The row index is 2.
-Sample 624f51415b7f7b84719eb3446f11b467333c. The row index is 3.
-Sample 3b6cc3a6f98edd5f7c77fa6ba1579bed0044. The row index is 4.
-Sample 87874151a05df39925b1d41670b6083e49dc. The row index is 5.
-Sample bf5d62a54ea114c1b810c125f1f1af814d9f. The row index is 6.
-Sample 367fff9fe700a74d8ed60191251b705cf33e. The row index is 7.
-Sample cada91ebcbfdc99b8a359a5751d07e449ba2. The row index is 8.
-Sample b6384feeb6b71cf9028d794d7e33009d9114. The row index is 9.
-Sample 9c0ca9fbcf1ba88a6f4a976ab0055ea85409. The row index is 10.
-Sample bdbe855ca8b6d86436918ec7b8bf5866560b. The row index is 11.
-Sample 1ff0a41e1b9549e8e4fcad768b047d785a5b. The row index is 12.
-Sample bab142b7c1539a89493b6fb33f7c9231a5e5. The row index is 13.
-Sample df56536276163b362d7e5b7a543846c30dfe. The row index is 14.
-Sample 98feb8cd545747706a6947e8572f2c8a62c0. The row index is 15.
-Sample 5f6aaaffe82cb69582c8b09c7c2eb383108f. The row index is 16.
-Sample ad5bbe300c44b1dcc8a1b1acebd8b9ff4e79. The row index is 17.
+Sample a937a27e8a3b346975b1cb279f6653a8b0c9. The row index is 0.
+Sample 80aa3be748b4c56c296c6322dfe4ec899434. The row index is 1.
+Sample c1111beca9f5ab53d512f187f614c93aa9ea. The row index is 2.
+Sample 2e9a75a907dabba6facd23df983165aac6ac. The row index is 3.
+Sample 4b957e63c92baa01fe73d65fd718e1af06c1. The row index is 4.
+Sample a1837ae67edd50ac62fabee9b7b468a8da7d. The row index is 5.
+Sample 77741192829ba3b5164a3cd56b4fa4e324ad. The row index is 6.
+Sample d1ec2d7b0cc22093110511fb9b04d71a9f78. The row index is 7.
+Sample 5f8c48e55d0920fb2710533e865deecf6f65. The row index is 8.
+Sample b3267db5da59990e01412c5a6d7ad98627fa. The row index is 9.
+Sample 3eafd57e7d892521ff756fd82c95d25b8a4c. The row index is 10.
+Sample c6c18a134155c839399dffca4dddcb20233c. The row index is 11.
+Sample 5bf4a00fff6490b26ed083ec1ace8c4dce0c. The row index is 12.
+Sample c4d1f0e465e38c268b944ca694ac5da9558a. The row index is 13.
+Sample 11ff9324db2ab9fce73aecaada86d73c044e. The row index is 14.
+Sample 16315a3309d4e16abd2b8648595051ce3966. The row index is 15.
+Sample 66eed0c696a188d4842c9ea074a33ec133da. The row index is 16.
+Sample 1930da4f5f72a4aa615196d50b2525f2c947. The row index is 17.
 
 ## January 1, 2000
 
