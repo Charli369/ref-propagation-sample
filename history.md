@@ -2,6 +2,19 @@
 
 Synthetic timing samples only. No actual research claims.
 
+## January 3, 2000
+
+**New Results Added**
+
+*Copper Finch* ([family 14194](CONTENTS.md#family-14194)). We prove the Copper Finch conjecture.
+
+- [Notes 0](preprints/item-0/paper.txt)
+- [Notes 1](preprints/item-1/paper.txt)
+- [Notes 2](preprints/item-2/paper.txt)
+- [Notes 3](preprints/item-3/paper.txt)
+
+This result covers only the finite sample.
+
 ## January 2, 2000
 
 **New Results Added**
